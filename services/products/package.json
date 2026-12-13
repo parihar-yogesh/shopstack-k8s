@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "fastify": "5.12.8",
-    "node-pg-migrate": "9.0.0",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.23.1"
   },
   "devDependencies": {
